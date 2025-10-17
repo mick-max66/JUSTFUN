@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulator</title>
+<style>
+  body {
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .atm-box {
+    background-color: white;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    width: 320px;
+    text-align: center;
+  }
+
+  input {
+    padding: 10px;
+    width: 80%;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+  }
+
+  button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+  }
+
+  button:hover {
+    background-color: #0056b3;
+  }
+
+  #message {
+    margin-top: 15px;
+    font-weight: bold;
+  }
+
+  #withdrawForm {
+    display: none; 
+  }
+
+  .blocked {
+    background-color: #ddd;
+    color: gray;
+  }
+</style>
+</head>
+<body>
+
+<div class="atm-box">
+  <h1>ATM SIMULATOR</h1>
+  <div id="pinForm">
+    <label>Enter PIN:</label><br>
+    <input type="password" id="pinInput"><br>
+    <button onclick="checkPin()">Submit</button>
+  </div>
+  <div id="withdrawForm">
+    <label>Enter Amount:</label><br>
+    <input type="number" id="amountInput"><br>
+    <button onclick="withdrawMoney()">Withdraw</button>
+    <button onclick="checkBalance()">Check Balance</button>
+  </div>
+  <p id="message"></p>
+</div>
+<script src="ell.js"></script>
+</body>
+</html>
