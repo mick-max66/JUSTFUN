@@ -4,7 +4,7 @@ let correctPin = "1234";
   const maxAttempts = 3;
 
   function checkPin() {
-    const enteredPinq12 = document.getElementById("pinInput").value;
+    const enteredPin = document.getElementById("pinInput").value;
 
     if (enteredPin === correctPin) {
       document.getElementById("message").innerText = "PIN correct. Welcome!";
